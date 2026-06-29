@@ -1,0 +1,124 @@
+/* --- Réinitialisation de base --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f6f7f8; /* Fond gris-blanc très clair */
+    color: #1a1a1a;
+}
+
+/* --- Barre de Navigation --- */
+.main-header {
+    background-color: #333333; /* Noir anthracite */
+    color: #ffffff;
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.logo {
+    font-size: 1.25rem;
+    font-weight: normal;
+}
+
+/* --- Zone Principale et Grille --- */
+.content-area {
+    padding: 40px 20px;
+}
+
+.grille{
+    max-width: 600px;
+    margin: 0 auto;
+    display:grid;
+    /* Crée 3 colonnes de largeur égale, ou moins si l'écran est petit */
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px; /* Espace entre les cartes */
+    column-gap: 20px;
+    row-gap: 0px;
+}
+
+/* --- Style d'une Carte --- */
+.card {
+    background-color: #ffffff;
+    border-radius: 8px; /* Bords arrondis */
+    overflow: hidden; /* Empêche l'image de dépasser */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); /* Ombre douce */
+    padding: 15px;
+    
+    /* Flexbox pour le contenu interne afin d'aligner le bouton en bas */
+    display: flex;
+    flex-direction: column;
+}
+
+.card-2 {
+    background-color: #ffffff;
+    border-radius: 8px; /* Bords arrondis */
+    overflow: hidden; /* Empêche l'image de dépasser */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); /* Ombre douce */
+    padding: 15px;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-img {
+    width: 100%;
+    height: 180px; /* Hauteur fixe pour l'image */
+    object-fit: cover; /* Recadre l'image sans la déformer */
+    border-bottom: 1px solid #f0f0f0;
+    border-radius: 10px;
+}
+
+.corp_produit {
+    padding: 20px;
+    
+    /* Flexbox pour le corps afin de pousser le bouton */
+    flex-grow: 1; /* Prend tout l'espace vertical disponible */
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+.card-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.card-text {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: #666666;
+    margin-bottom: 20px; /* Espace avant le bouton */
+    
+    /* Ce paramètre pousse le bouton en bas de la carte */
+    margin-top: 0;
+    margin-bottom: auto; 
+}
+
+/* --- Style du Bouton --- */
+.card-btn {
+    display: inline-block;
+    align-self: flex-start; /* Aligne le bouton à gauche */
+    text-decoration: none;
+    background-color: #5544dd; /* Bleu-violet */
+    color: #ffffff;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+
+
